@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Discourse | Soccer, Politics & Aviation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: { accent: '#0f766e' }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-neutral-50 dark:bg-neutral-900 text-neutral-900 dark:text-neutral-100 transition-colors duration-200 antialiased">
+
+  <header class="sticky top-0 z-50 bg-white/80 dark:bg-neutral-900/80 backdrop-blur border-b border-neutral-200 dark:border-neutral-800">
+    <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#" class="font-serif text-xl font-bold tracking-tight">THE DISCOURSE</a>
+      <nav class="hidden sm:flex gap-6 text-sm font-medium text-neutral-600 dark:text-neutral-300">
+        <a href="#soccer" class="hover:text-teal-600 dark:hover:text-teal-400">Soccer</a>
+        <a href="#politics" class="hover:text-teal-600 dark:hover:text-teal-400">Politics</a>
+        <a href="#aviation" class="hover:text-teal-600 dark:hover:text-teal-400">Aviation</a>
+      </nav>
+      <button onclick="document.documentElement.classList.toggle('dark')" class="p-2 text-xs rounded border border-neutral-300 dark:border-neutral-700">
+        🌗 Toggle Dark Mode
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-12 space-y-12">
+    <section class="text-center space-y-4 border-b border-neutral-200 dark:border-neutral-800 pb-10">
+      <span class="text-xs uppercase font-bold text-teal-600 tracking-widest">Independent Journal</span>
+      <h1 class="font-serif text-4xl sm:text-6xl font-extrabold">Depth Over Breaking News</h1>
+      <p class="max-w-xl mx-auto text-neutral-600 dark:text-neutral-400 text-sm sm:text-base">
+        Structural analysis across modern geopolitics, tactical football, and aerospace systems.
+      </p>
+    </section>
+
+    <section className="space-y-6">
+      <h2 class="font-serif text-2xl font-bold">Featured Essays</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        
+        <article id="soccer" class="p-6 bg-white dark:bg-neutral-800 rounded-xl border border-neutral-200 dark:border-neutral-700 flex flex-col justify-between">
+          <div class="space-y-3">
+            <span class="text-xs font-bold text-teal-600 dark:text-teal-400 uppercase">Soccer</span>
+            <h3 class="font-serif text-lg font-bold">The Spatial Revolution: Inverted Fullbacks</h3>
+            <p class="text-xs text-neutral-600 dark:text-neutral-400 line-clamp-3">How positional play transformed wide defenders into central midfield controllers.</p>
+          </div>
+          <span class="text-[10px] text-neutral-400 pt-4 block border-t border-neutral-100 dark:border-neutral-700 mt-4">8 min read</span>
+        </article>
+
+        <article id="politics" class="p-6 bg-white dark:bg-neutral-800 rounded-xl border border-neutral-200 dark:border-neutral-700 flex flex-col justify-between">
+          <div class="space-y-3">
+            <span class="text-xs font-bold text-teal-600 dark:text-teal-400 uppercase">Politics</span>
+            <h3 class="font-serif text-lg font-bold">Silicon Chokepoints in Global Tech</h3>
+            <p class="text-xs text-neutral-600 dark:text-neutral-400 line-clamp-3">Why state subsidies and export controls are replacing just-in-time manufacturing.</p>
+          </div>
+          <span class="text-[10px] text-neutral-400 pt-4 block border-t border-neutral-100 dark:border-neutral-700 mt-4">12 min read</span>
+        </article>
+
+        <article id="aviation" class="p-6 bg-white dark:bg-neutral-800 rounded-xl border border-neutral-200 dark:border-neutral-700 flex flex-col justify-between">
+          <div class="space-y-3">
+            <span class="text-xs font-bold text-teal-600 dark:text-teal-400 uppercase">Aviation</span>
+            <h3 class="font-serif text-lg font-bold">Decarbonizing the Skies: The SAF Gap</h3>
+            <p class="text-xs text-neutral-600 dark:text-neutral-400 line-clamp-3">Examining the energy densities and infrastructure hurdles facing hydrogen airliners.</p>
+          </div>
+          <span class="text-[10px] text-neutral-400 pt-4 block border-t border-neutral-100 dark:border-neutral-700 mt-4">10 min read</span>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center py-8 text-xs text-neutral-500 border-t border-neutral-200 dark:border-neutral-800 mt-12">
+    © The Discourse. Published on Netlify.
+  </footer>
+</body>
+</html>
